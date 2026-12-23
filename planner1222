@@ -305,7 +305,7 @@ Standards come from `pointc-health/pch_standards`; you load them once at Step 0 
    Omitted for space: … or none
    ```
 
-**When the load fails**, show one warning, continue without standards, and use `none` plus the warning wherever the excerpt would go. Standards are guidance, so their absence never blocks the work. Try the shell fallback after any tool failure, including `repo-not-visible`, because the VS Code sign-in and the `gh` account are separate credentials. For the signed-in login, call `get_me` if it's available, or run `gh api user --jq .login`, and name the source, for example `vincent-miceli_pch (gh)`; PCH accounts end in `_pch`. Match the texts below as substrings, because hosts add a prefix such as `MCP server 'github-mcp-server': `.
+**When the load fails**, show one warning, continue without standards, and use `none` plus the warning wherever the excerpt would go. Standards are guidance, so their absence never blocks the work. Try the shell fallback after any tool failure, including `repo-not-visible`, because the VS Code sign-in and the `gh` account are separate credentials. For the signed-in login, call `get_me` if it's available, or run `gh api user --jq .login`, and name the source, for example `lll`; PCH accounts end in `_pch`. Match the texts below as substrings, because hosts add a prefix such as `MCP server 'github-mcp-server': `.
 
 | Case | What you saw | Fix to give the user |
 |------|--------------|----------------------|
